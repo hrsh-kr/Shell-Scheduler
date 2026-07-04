@@ -1,0 +1,5 @@
+# Build and binary files
+bin/
+build/
+*.o
+.DS_Store
